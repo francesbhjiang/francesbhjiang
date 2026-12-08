@@ -17,26 +17,26 @@
 
 ### About
 
-I'm Frances, a master's student in Logistics Engineering and Management with an industry background in software engineering and business analysis.
-My research focuses on operations research and logistics management.
-I study how uncertainty affects routing decisions, transportation risk, and delivery reliability in multi-modal logistics networks.
+I'm Frances.   
+I spent a few years in software engineering and business analysis before coming back to graduate school in Logistics Engineering and Management.  
+I like turning real-world problems into mathematical models, clean code, and automated workflows.
 
 
 ### Currently exploring
 
-- Transportation and logistics systems under uncertainty
-- Operations research and the Physical Internet
-- AI for science
-- Reproducible agent workflows
+- Multi-agent orchestration and automated workflows
+- Reproducible research workflows
+- Physical Internet and resilient logistics networks
+- Minimalist living and steady routines
 
 
 ### Explore more
 
 | Focus | Link |
 | :--- | :--- |
-| What do I study? | [**Academic Homepage**](https://francesbhjiang.github.io/profile/) |
-| What do I create? | [**Open Source**](https://github.com/francesbhjiang?tab=repositories) |
-| How do I experience the world? | [**My Summertime**](https://francesbhjiang.github.io/MySummertime/) |
+| What do I study? | <a href="https://francesbhjiang.github.io/profile/"><img src="https://img.shields.io/badge/%20Publications%20-3D7A68?style=flat&logo=googlescholar&logoColor=white" alt="Publications" height="25" /></a> |
+| What do I create? | <a href="https://github.com/francesbhjiang?tab=repositories"><img src="https://img.shields.io/badge/%20Open%20Source%20-181717?style=flat&logo=github&logoColor=white" alt="Open Source" height="25" /></a> |
+| How do I experience the world? | <a href="https://francesbhjiang.github.io/MySummertime/"><img src="https://img.shields.io/badge/%20My%20Summertime%20-D97757?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjQiLz48cGF0aCBkPSJNMTIgMnYyTTEyIDIwdi0yTTQuOTMgNC45M2wxLjQxIDEuNDFNMTcuNjYgMTcuNjZsMS40MSAxLjQxTTIgMTJoMk0yMCAxMmgtMk02LjM0IDE3LjY2bC0xLjQxIDEuNDFNMTkuMDcgNC45M2wtMS40MSAxLjQxIi8+PC9zdmc%2B" alt="My Summertime" height="25" /></a> |
 
 
 ### 365 Days of building
